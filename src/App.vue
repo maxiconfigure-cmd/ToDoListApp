@@ -1,4 +1,4 @@
-<script setup>
+<!-- <script setup>
 import { ref } from "vue";
 import { useToDoListOperationsStore } from "./Stores/ToDoListOperationsStore";
 
@@ -114,7 +114,7 @@ function loaditemsinfo(id) {
                 class="btn list-group-item d-flex justify-content-between align-items-center"
               >
                 <!-- Id = {{ item.Id }} -->
-                <input
+                <!-- <input
                   type="checkbox"
                   class="btn-check"
                   :id="'check-' + item.Id"
@@ -126,7 +126,6 @@ function loaditemsinfo(id) {
                 >
                   {{ item.ItemTitle }}
                 </label>
-                <!-- <button class="btn btn-sm btn-outline-danger" @click="store.DeleteListItem(item.Id)">✕</button> -->
               </li>
             </ul>
             <button
@@ -173,4 +172,8 @@ function loaditemsinfo(id) {
       </div>
     </div>
   </body>
+</template> --> 
+
+<template>
+  <RouterView />
 </template>

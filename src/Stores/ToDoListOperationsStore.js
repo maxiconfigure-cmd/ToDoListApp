@@ -8,6 +8,7 @@ export const useToDoListOperationsStore = defineStore(
       ItemArray: [],
       ListId: 0,
       ItemId: 0,
+      activeListId: null,
 
     }),
 
